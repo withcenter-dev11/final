@@ -1,0 +1,63 @@
+{
+  "character": "/Volumes/T7/final/asssets/mob/exosuit_with_staff.blend",
+  "animations_dir": null,
+  "use_embedded_anim": true,
+  "outputs": "/Volumes/T7/final/outputs/exosuit_with_staff",
+  "name": "exosuit_with_staff",
+  "frames_dir": "/Volumes/T7/final/outputs/exosuit_with_staff/frames",
+  "measure_path": "/Volumes/T7/final/outputs/exosuit_with_staff/_measure.json",
+  "sheet_out_dir": "/Volumes/T7/final/assets/mob/exosuit_with_staff",
+  "info_out_dir": "/Volumes/T7/final/game-assets/sprites",
+  "kind": "exosuit_with_staff",
+  "k": 128.0,
+  "size": 128,
+  "directions": 16,
+  "frames": {
+    "idle": 8,
+    "walk": 12,
+    "attack": 16,
+    "hit": 8,
+    "death": 8
+  },
+  "actions": [
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "death"
+  ],
+  "action_scales": {
+    "idle": 1.0,
+    "walk": 1.0,
+    "attack": 1.0,
+    "hit": 1.0,
+    "death": 1.0
+  },
+  "loop_actions": [
+    "idle",
+    "walk",
+    "run"
+  ],
+  "render_res": 256,
+  "elev": 30.0,
+  "margin": 1.3,
+  "scale": 1.0,
+  "shading": "eevee",
+  "color_level": 5,
+  "png_colors": 256,
+  "draft": false,
+  "weapon": null,
+  "weapon_bone": "mixamorig:RightHand",
+  "weapon_loc": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "weapon_rot": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "weapon_scale": 1.0,
+  "weapon_ref_height": 0.0
+}
